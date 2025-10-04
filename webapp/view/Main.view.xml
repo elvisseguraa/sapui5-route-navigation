@@ -1,0 +1,51 @@
+<mvc:View
+    controllerName="com.esegura.pe.demo.controller.Main"
+    xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true"
+    xmlns="sap.m"
+    xmlns:t="sap.ui.table"
+>
+    <Page>
+        <content>
+            <Panel
+                id="panelProductsTest"
+                expandable="true"
+                expanded="true"
+                width="auto"
+                class="sapUiResponsiveMargin"
+            >
+                <content>
+                    <Table
+                        items="{oDataProducts>/}"
+                        inset="false"
+                        growing="true"
+                    >
+                        <columns>
+                            <Column>
+                                <Text text="Main Category Name" />
+                            </Column>
+                            <Column>
+                                <Text text="Name Product" />
+                            </Column>
+                            <Column>
+                                <Text text="Price" />
+                            </Column>
+                        </columns>
+                        <items>
+                            <ColumnListItem
+                                type="Navigation"
+                                press="onGoToDetail"
+                            >
+                                <cells>
+                                    <Text text="{oDataProducts>MainCategoryName}" />
+                                    <Text text="{oDataProducts>Name}" />
+                                    <Text text="{oDataProducts>Price}" />
+                                </cells>
+                            </ColumnListItem>
+                        </items>
+                    </Table>
+                </content>
+            </Panel>
+        </content>
+    </Page>
+</mvc:View>

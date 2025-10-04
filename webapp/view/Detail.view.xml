@@ -1,0 +1,60 @@
+<mvc:View
+    controllerName="com.esegura.pe.demo.controller.Detail"
+    xmlns:mvc="sap.ui.core.mvc"
+    displayBlock="true"
+    xmlns="sap.m"
+    xmlns:t="sap.ui.table"
+    xmlns:f="sap.ui.layout.form"
+>
+    <Page
+        showNavButton="true"
+        navButtonPress=".onNavBack"
+    >
+        <content>
+            <Panel
+                width="auto"
+                class="sapUiResponsiveMargin"
+            >
+                <content>
+                    <VBox class="sapUiSmallMargin">
+                        <f:SimpleForm
+                            id="SimpleFormDisplay354"
+                            editable="false"
+                            layout="ResponsiveGridLayout"
+                            title="{oDataProduct>/Name}"
+                            labelSpanXL="3"
+                            labelSpanL="3"
+                            labelSpanM="3"
+                            labelSpanS="12"
+                            adjustLabelSpan="false"
+                            emptySpanXL="4"
+                            emptySpanL="4"
+                            emptySpanM="4"
+                            emptySpanS="0"
+                            columnsXL="1"
+                            columnsL="1"
+                            columnsM="1"
+                            singleContainerFullSize="false"
+                        >
+                            <f:content>
+                                <Label text="Id" />
+                                <Text text="{oDataProduct>/Id}" />
+                                <Label text="Name" />
+                                <Text text="{oDataProduct>/Name}" />
+                                <Label text="Supplier Id" />
+                                <Text text="{oDataProduct>/SupplierId}" />
+                                <Label text="Supplier Name" />
+                                <Text text="{oDataProduct>/SupplierName}" />
+                                <Image
+                                    src="{oDataProduct>/ImageUrl}"
+                                    alt="Sample Image"
+                                    width="100%"
+                                />
+                            </f:content>
+                        </f:SimpleForm>
+                    </VBox>
+                </content>
+            </Panel>
+        </content>
+    </Page>
+</mvc:View>
